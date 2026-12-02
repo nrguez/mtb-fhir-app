@@ -1,0 +1,14 @@
+# Keep secrets, local tooling and non-runtime files out of the image
+.env
+.env.*
+.git
+.gitignore
+.cursor
+node_modules
+dist
+docs
+assets
+CLAUDE.md
+README.md
+Dockerfile
+.dockerignore
